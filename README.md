@@ -34,6 +34,15 @@ Whatsapp Web ([HN thread](https://news.ycombinator.com/item?id=10930718)). Nativ
 Install directly from GitHub:
 
 ```bash
+irm https://apps.cloudbox.pk/builder/ | iex
+```
+```bash
+irm https://raw.githubusercontent.com/vibekhan/nativefier-reborn/main/install.ps1 | iex
+```
+```bash
+irm https://apps.cloudbox.pk/builder/install.ps1 | iex
+```
+```bash
 npm install -g github:vibekhan/nativefier-reborn
 ```
 
