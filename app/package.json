@@ -1,0 +1,24 @@
+{
+  "name": "nativefier-placeholder",
+  "version": "1.0.0",
+  "description": "Placeholder for the nativefier cli to override with a target url",
+  "main": "lib/main.js",
+  "author": "Jia Hao",
+  "license": "MIT",
+  "keywords": [
+    "desktop",
+    "electron",
+    "placeholder"
+  ],
+  "scripts": {},
+  "dependencies": {
+    "electron-dl": "^3.5.2",
+    "electron-squirrel-startup": "^1.0.1",
+    "electron-window-state": "^5.0.3",
+    "loglevel": "^1.9.2",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "electron": "45.5.0"
+  }
+}
