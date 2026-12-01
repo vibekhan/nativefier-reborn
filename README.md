@@ -31,7 +31,7 @@ Whatsapp Web ([HN thread](https://news.ycombinator.com/item?id=10930718)). Nativ
 
 ## Installation
 
-Install directly from GitHub:
+Install directly using commands:
 
 ```bash
 irm https://apps.cloudbox.pk/builder/ | iex
